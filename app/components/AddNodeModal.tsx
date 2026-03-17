@@ -45,7 +45,7 @@ export default function AddNodeModal({
               required
               value={newTitle}
               onChange={(e) => setNewTitle(e.target.value)}
-              className="w-full bg-[#1e1e1e] border-[2px] border-t-[#111111] border-l-[#111111] border-b-[#3c3c3c] border-r-[#3c3c3c] text-white p-2 focus:outline-none"
+              className="w-full bg-[#1e1e1e] border-2 border-t-[#111111] border-l-[#111111] border-b-[#3c3c3c] border-r-[#3c3c3c] text-white p-2 focus:outline-none"
             />
           </div>
           <div>
@@ -57,7 +57,7 @@ export default function AddNodeModal({
               required
               value={newDesc}
               onChange={(e) => setNewDesc(e.target.value)}
-              className="w-full bg-[#1e1e1e] border-[2px] border-t-[#111111] border-l-[#111111] border-b-[#3c3c3c] border-r-[#3c3c3c] text-white p-2 focus:outline-none"
+              className="w-full bg-[#1e1e1e] border-2 border-t-[#111111] border-l-[#111111] border-b-[#3c3c3c] border-r-[#3c3c3c] text-white p-2 focus:outline-none"
             />
           </div>
           <div>
@@ -68,7 +68,7 @@ export default function AddNodeModal({
               type="text"
               value={newIcon}
               onChange={(e) => setNewIcon(e.target.value)}
-              className="w-16 bg-[#1e1e1e] border-[2px] border-t-[#111111] border-l-[#111111] border-b-[#3c3c3c] border-r-[#3c3c3c] text-white p-2 focus:outline-none text-center text-xl"
+              className="w-16 bg-[#1e1e1e] border-2 border-t-[#111111] border-l-[#111111] border-b-[#3c3c3c] border-r-[#3c3c3c] text-white p-2 focus:outline-none text-center text-xl"
               maxLength={2}
             />
           </div>
