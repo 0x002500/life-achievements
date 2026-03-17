@@ -1,29 +1,16 @@
 "use client";
+
 import React, { useState } from "react";
 import { Achievement } from "./types/achievement";
 import TreeCanvas from "./components/TreeCanvas";
 import AddNodeModal from "./components/AddNodeModal";
-
-const initialAchievements: Achievement[] = [
-  {
-    id: "root",
-    title: "Minecraft",
-    description: "The heart and story of the game.",
-    parentId: null,
-    icon: "🌍",
-  },
-  {
-    id: "stone_age",
-    title: "Stone Age",
-    description: "Mine stone with your new pickaxe.",
-    parentId: "root",
-    icon: "⛏️",
-  },
-];
+import { useAchievements } from "./hooks/useAchievements";
 
 export default function AdvancementsPage() {
-  const [achievements, setAchievements] =
-    useState<Achievement[]>(initialAchievements);
+  // Pull our state and functions from the custom hook
+  const { achievements, addAchievement, isLoaded } = useAchievements();
+
+  // UI State
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedParentId, setSelectedParentId] = useState<string | null>(null);
 
@@ -33,9 +20,20 @@ export default function AdvancementsPage() {
   };
 
   const handleAddNode = (newNode: Achievement) => {
-    setAchievements([...achievements, newNode]);
+    addAchievement(newNode);
     setIsModalOpen(false);
   };
+
+  // Prevent UI flashing or hydration errors while reading localStorage
+  if (!isLoaded) {
+    return (
+      <div className="min-h-screen bg-black/80 flex items-center justify-center p-8 font-sans">
+        <p className="text-white text-xl font-bold">
+          Loading Generating World...
+        </p>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-black/80 flex items-center justify-center p-8 font-sans">
