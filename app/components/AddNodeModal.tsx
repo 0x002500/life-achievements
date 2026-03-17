@@ -76,13 +76,13 @@ export default function AddNodeModal({
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2 bg-[#8b8b8b] text-white font-bold border-[2px] border-t-[#aaaaaa] border-l-[#aaaaaa] border-b-[#5c5c5c] border-r-[#5c5c5c] hover:bg-[#9b9b9b]"
+              className="px-4 py-2 bg-[#8b8b8b] text-white font-bold border-2 border-t-[#aaaaaa] border-l-[#aaaaaa] border-b-[#5c5c5c] border-r-[#5c5c5c] hover:bg-[#9b9b9b]"
             >
               Cancel
             </button>
             <button
               type="submit"
-              className="px-4 py-2 bg-[#3c8527] text-white font-bold border-[2px] border-t-[#54a83b] border-l-[#54a83b] border-b-[#224f15] border-r-[#224f15] hover:bg-[#459c2d]"
+              className="px-4 py-2 bg-[#3c8527] text-white font-bold border-2 border-t-[#54a83b] border-l-[#54a83b] border-b-[#224f15] border-r-[#224f15] hover:bg-[#459c2d]"
             >
               Create
             </button>

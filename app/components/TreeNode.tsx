@@ -32,7 +32,7 @@ export default function TreeNode({
         </div>
         <button
           onClick={() => onOpenAddModal(node.id)}
-          className="absolute -right-3 -bottom-3 hidden group-hover:flex items-center justify-center w-8 h-8 bg-[#3c8527] text-white font-bold border-[2px] border-t-[#54a83b] border-l-[#54a83b] border-b-[#224f15] border-r-[#224f15] hover:bg-[#459c2d]"
+          className="absolute -right-3 -bottom-3 hidden group-hover:flex items-center justify-center w-8 h-8 bg-[#3c8527] text-white font-bold border-2 border-t-[#54a83b] border-l-[#54a83b] border-b-[#224f15] border-r-[#224f15] hover:bg-[#459c2d]"
           title="Add Child"
         >
           +
