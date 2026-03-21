@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Achievement } from "../types/achievement";
+import { Achievement } from "../_types/achievement";
 
 const STORAGE_KEY = "minecraft_achievements_v1";
 
