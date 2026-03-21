@@ -6,11 +6,13 @@ import { Achievement } from "../types/achievement";
 interface TreeCanvasProps {
   achievements: Achievement[];
   onOpenAddModal: (parentId: string) => void;
+  onToggleCompletion: (id: string) => void;
 }
 
 export default function TreeCanvas({
   achievements,
   onOpenAddModal,
+  onToggleCompletion,
 }: TreeCanvasProps) {
   const rootNodes = achievements.filter((a) => a.parentId === null);
 
@@ -65,6 +67,7 @@ export default function TreeCanvas({
               node={rootNode}
               allNodes={achievements}
               onOpenAddModal={onOpenAddModal}
+              onToggleCompletion={onToggleCompletion}
             />
           ))}
         </div>

@@ -8,7 +8,7 @@ import { useAchievements } from "./hooks/useAchievements";
 
 export default function AdvancementsPage() {
   // Pull our state and functions from the custom hook
-  const { achievements, addAchievement, isLoaded } = useAchievements();
+  const { achievements, addAchievement, toggleCompletion, isLoaded } = useAchievements();
 
   // UI State
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -49,6 +49,7 @@ export default function AdvancementsPage() {
           <TreeCanvas
             achievements={achievements}
             onOpenAddModal={openAddModal}
+            onToggleCompletion={toggleCompletion}
           />
         </div>
       </div>

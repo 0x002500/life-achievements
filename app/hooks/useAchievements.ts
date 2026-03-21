@@ -12,6 +12,7 @@ const defaultAchievements: Achievement[] = [
     description: "The heart and story of the game.",
     parentId: null,
     icon: "🌍",
+    completed: false,
   },
   {
     id: "stone_age",
@@ -19,6 +20,7 @@ const defaultAchievements: Achievement[] = [
     description: "Mine stone with your new pickaxe.",
     parentId: "root",
     icon: "⛏️",
+    completed: false,
   },
 ];
 
@@ -51,9 +53,24 @@ export function useAchievements() {
     });
   };
 
+  const toggleCompletion = (id: string) => {
+    setAchievements((prev) => {
+      const updatedAchievements = prev.map((achievement) => {
+        if (achievement.id === id) {
+          const newCompleted = !achievement.completed;
+          return { ...achievement, completed: newCompleted };
+        }
+        return achievement;
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(updatedAchievements));
+      return updatedAchievements;
+    });
+  };
+
   return {
     achievements,
     addAchievement,
+    toggleCompletion,
     isLoaded,
   };
 }

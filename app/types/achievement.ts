@@ -4,4 +4,5 @@ export type Achievement = {
   description: string;
   parentId: string | null;
   icon?: string;
+  completed?: boolean;
 };
