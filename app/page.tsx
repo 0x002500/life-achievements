@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
-import { Achievement } from "./types/achievement";
-import TreeCanvas from "./components/TreeCanvas";
-import AddNodeModal from "./components/AddNodeModal";
-import { useAchievements } from "./hooks/useAchievements";
+import { Achievement } from "./_types/achievement";
+import TreeCanvas from "./_components/TreeCanvas";
+import AddNodeModal from "./_components/AddNodeModal";
+import { useAchievements } from "./_hooks/useAchievements";
 
 export default function AdvancementsPage() {
   // Pull our state and functions from the custom hook

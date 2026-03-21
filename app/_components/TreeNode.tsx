@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { Achievement } from "../types/achievement";
+import { Achievement } from "../_types/achievement";
 
 interface TreeNodeProps {
   node: Achievement;

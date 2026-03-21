@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import { Achievement } from "../types/achievement";
+import { Achievement } from "../_types/achievement";
 
 interface AddNodeModalProps {
   parentId: string | null;

@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useRef } from "react";
 import TreeNode from "./TreeNode";
-import { Achievement } from "../types/achievement";
+import { Achievement } from "../_types/achievement";
 
 interface TreeCanvasProps {
   achievements: Achievement[];
